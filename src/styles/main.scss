@@ -1,0 +1,31 @@
+@import './variables';
+
+.app-container {
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: $primary-color; // ცვლადი variables.scss-დან
+  padding: 1rem;
+  nav {
+    display: flex;
+    justify-content: space-between;
+    a {
+      margin-right: 1rem;
+      color: white;
+    }
+  }
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  margin: 2rem auto;
+  input {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+  }
+}
